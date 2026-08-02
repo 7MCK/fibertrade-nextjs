@@ -25,6 +25,7 @@ export default function Nav() {
           </li>
           <li><Link href="/prices">Live Prices</Link></li>
           <li><Link href="/marketplace">Marketplace</Link></li>
+          <li><Link href="/guides">Guides</Link></li>
           <li><Link href="/about">About</Link></li>
           <li><Link href="/contact">Contact</Link></li>
           <li><a href="#" className="nav-cta" onClick={(e) => { e.preventDefault(); setModalOpen(true) }}>Join the marketplace</a></li>

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import SchemaMarkup from '../../components/SchemaMarkup'
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/verification/' },
@@ -7,9 +8,29 @@ export const metadata: Metadata = {
     'How FiberTrade verifies counterparties and certifies material claims: KYC, GRS (Global Recycled Standard), recycled-content traceability and digital product passports.',
 }
 
+const webPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Verification & Certifications | FiberTrade',
+  description:
+    'How FiberTrade verifies counterparties and certifies material claims: KYC, GRS (Global Recycled Standard), recycled-content traceability and digital product passports.',
+  url: 'https://www.fibertrade.com/verification/',
+  isPartOf: { '@type': 'WebSite', name: 'FiberTrade', url: 'https://www.fibertrade.com' },
+}
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'FiberTrade', item: 'https://www.fibertrade.com' },
+    { '@type': 'ListItem', position: 2, name: 'Verification & Certifications', item: 'https://www.fibertrade.com/verification/' },
+  ],
+}
+
 export default function VerificationPage() {
   return (
     <>
+      <SchemaMarkup schemas={[webPageSchema, breadcrumbSchema]} />
       <div className="page-hero">
         <div className="page-hero-inner">
           <p className="badge-line">Verification &amp; Certifications</p>

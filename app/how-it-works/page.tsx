@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import SchemaMarkup from '../../components/SchemaMarkup'
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/how-it-works/' },
@@ -8,9 +9,20 @@ export const metadata: Metadata = {
     'How FiberTrade works: verify, list or discover via the Fiber Finder, agree terms, and settle securely for PET, PP and PA staple fiber and filament yarn.',
 }
 
+const webPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'How It Works | FiberTrade',
+  description:
+    'How FiberTrade works: verify, list or discover via the Fiber Finder, agree terms, and settle securely for PET, PP and PA staple fiber and filament yarn.',
+  url: 'https://www.fibertrade.com/how-it-works/',
+  isPartOf: { '@type': 'WebSite', name: 'FiberTrade', url: 'https://www.fibertrade.com' },
+}
+
 export default function HowItWorksPage() {
   return (
     <>
+      <SchemaMarkup schemas={[webPageSchema]} />
       <div className="page-hero">
         <div className="page-hero-inner">
           <p className="badge-line">How It Works</p>

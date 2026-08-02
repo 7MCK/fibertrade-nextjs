@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import SchemaMarkup from '../../components/SchemaMarkup'
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/for-buyers/' },
@@ -7,9 +8,20 @@ export const metadata: Metadata = {
     'Source PET, PP and PA staple fiber and filament yarn from verified producers and traders on FiberTrade. Spec-matched sourcing, GRS-certified recycled content.',
 }
 
+const webPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'For Buyers | FiberTrade',
+  description:
+    'Source PET, PP and PA staple fiber and filament yarn from verified producers and traders on FiberTrade.',
+  url: 'https://www.fibertrade.com/for-buyers/',
+  isPartOf: { '@type': 'WebSite', name: 'FiberTrade', url: 'https://www.fibertrade.com' },
+}
+
 export default function ForBuyersPage() {
   return (
     <>
+      <SchemaMarkup schemas={[webPageSchema]} />
       <div className="page-hero">
         <div className="page-hero-inner">
           <p className="badge-line">For Buyers</p>

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import FiberFinder from '../../components/FiberFinder'
+import SchemaMarkup from '../../components/SchemaMarkup'
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/marketplace/' },
@@ -8,9 +9,29 @@ export const metadata: Metadata = {
     'Browse sample fiber listings and RFQs across PET, PP and PA staple fiber and filament yarn. Use the Fiber Finder to filter by dtex, cut length, profile, color and origin. Illustrative data, with the live marketplace coming at launch.',
 }
 
+const webPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'FiberTrade Marketplace: Fiber Finder, Listings & RFQs',
+  description:
+    'Browse fiber listings and RFQs across PET, PP and PA staple fiber and filament yarn, filterable by dtex, cut length, profile, color and origin.',
+  url: 'https://www.fibertrade.com/marketplace/',
+  isPartOf: { '@type': 'WebSite', name: 'FiberTrade', url: 'https://www.fibertrade.com' },
+}
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'FiberTrade', item: 'https://www.fibertrade.com' },
+    { '@type': 'ListItem', position: 2, name: 'Marketplace', item: 'https://www.fibertrade.com/marketplace/' },
+  ],
+}
+
 export default function MarketplacePage() {
   return (
     <>
+      <SchemaMarkup schemas={[webPageSchema, breadcrumbSchema]} />
       <div className="page-hero">
         <div className="page-hero-inner">
           <p className="badge-line">Marketplace</p>
