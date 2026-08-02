@@ -1,0 +1,9 @@
+<svg viewBox="0 0 560 120" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(16,16)">
+    <path d="M6 10C6 10 18 10 18 24C18 38 30 38 30 38" fill="none" stroke="#241C18" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M6 38C6 38 18 38 18 24C18 10 30 10 30 10" fill="none" stroke="#C2622D" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+  <g font-family="'Sora','Inter','Segoe UI',Arial,sans-serif" fill="#241C18">
+    <text x="100" y="76" font-size="44" font-weight="700" letter-spacing="-1">Fiber<tspan font-weight="400" fill="#C2622D">Trade</tspan></text>
+  </g>
+</svg>
