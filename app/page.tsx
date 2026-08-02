@@ -42,6 +42,7 @@ export default function Home() {
           <div>
             <p className="section-label">The Fiber Marketplace</p>
             <h1>Every fiber.<br /><span>One market.</span></h1>
+            <p className="tagline" style={{ color: 'var(--copper-bright)', fontSize: '18px', fontWeight: 600, marginBottom: '16px' }}>Fibre you can prove.</p>
             <p>The marketplace for synthetic staple fiber and filament yarn — PET, PP and PA — virgin, semi-virgin and regenerated grades, connecting fiber producers, traders, spinners and nonwoven/technical manufacturers with verified counterparties and transparent, spec-matched sourcing.</p>
             <div className="hero-btns">
               <a href="#contact" className="btn-primary">Join the marketplace</a>

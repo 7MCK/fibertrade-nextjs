@@ -14,6 +14,7 @@ export default function VerificationPage() {
         <div className="page-hero-inner">
           <p className="badge-line">Verification &amp; Certifications</p>
           <h1>Verified counterparties. Certified fiber.</h1>
+          <p className="tagline">Fibre you can prove.</p>
           <p className="desc">FiberTrade brings institutional-grade trust to a market that still runs on phone calls and relationships. Here is how verification works, end to end.</p>
         </div>
       </div>
@@ -22,6 +23,7 @@ export default function VerificationPage() {
         <div className="content-inner">
           <h2>Counterparty verification (KYC)</h2>
           <p>Every producer, trader, spinner and buyer on FiberTrade completes Know Your Customer (KYC) verification before their first trade. This confirms company identity, ownership and legal standing — no anonymous listings, no unverifiable claims.</p>
+          <span className="verified-chip" style={{ marginTop: '16px' }}>✓ KYC Verified</span>
           <h2 style={{ marginTop: '40px' }}>Certified material, proven claims</h2>
           <p>Specification data and recycled-content certification are attached directly to the listing record — not left in an email attachment. Buyers can verify a claim before they commit, and carry that proof forward to their own customers.</p>
         </div>
@@ -35,6 +37,7 @@ export default function VerificationPage() {
               <div className="card-icon">♻️</div>
               <h3>GRS — Global Recycled Standard</h3>
               <p>The primary certification for regenerated fiber on FiberTrade. GRS verifies recycled input content and tracks it through the full supply chain, alongside social and environmental practice criteria.</p>
+              <span className="verified-chip" style={{ marginTop: '14px' }}>✓ GRS Certified</span>
             </div>
             <div className="info-card">
               <div className="card-icon">📋</div>

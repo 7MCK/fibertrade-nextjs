@@ -76,6 +76,7 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
                 <div className="card-icon">✅</div>
                 <h3>{c}</h3>
                 <p>Verified as part of the listing record and carried through to settlement.</p>
+                <span className="verified-chip" style={{ marginTop: '14px' }}>✓ Certified</span>
               </div>
             ))}
           </div>
