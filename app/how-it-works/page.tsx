@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/how-it-works/' },
   title: 'How It Works',
   description:
-    'How FiberTrade works: verify, list or discover via the Fiber Finder, agree terms, and settle securely — for PET, PP and PA staple fiber and filament yarn.',
+    'How FiberTrade works: verify, list or discover via the Fiber Finder, agree terms, and settle securely for PET, PP and PA staple fiber and filament yarn.',
 }
 
 export default function HowItWorksPage() {
@@ -15,7 +15,7 @@ export default function HowItWorksPage() {
         <div className="page-hero-inner">
           <p className="badge-line">How It Works</p>
           <h1>From listing to settlement</h1>
-          <p className="desc">A structured process built for the realities of the fiber trade — spec-matched sourcing, verified counterparties, certified material and secure settlement at every stage.</p>
+          <p className="desc">A structured process built for the realities of the fiber trade: spec-matched sourcing, verified counterparties, certified material and secure settlement at every stage.</p>
         </div>
       </div>
 
@@ -30,7 +30,7 @@ export default function HowItWorksPage() {
             <div className="step-3">
               <div className="step-num">2</div>
               <h3>List or discover</h3>
-              <p>Producers and traders list verified grades with full spec data — dtex, cut length, profile, crimp, color and origin. Buyers use the Fiber Finder to filter and discover matching listings.</p>
+              <p>Producers and traders list verified grades with full spec data: dtex, cut length, profile, crimp, color and origin. Buyers use the Fiber Finder to filter and discover matching listings.</p>
             </div>
             <div className="step-3">
               <div className="step-num">3</div>
@@ -42,7 +42,7 @@ export default function HowItWorksPage() {
             <div className="step-3">
               <div className="step-num">4</div>
               <h3>Settle securely</h3>
-              <p>Settlement, logistics and compliance support are handled on-platform, trade to delivery — a trade isn&apos;t done until material arrives.</p>
+              <p>Settlement, logistics and compliance support are handled on-platform, trade to delivery: a trade isn&apos;t done until material arrives.</p>
             </div>
             <div className="step-3">
               <div className="step-num">5</div>

@@ -51,7 +51,7 @@ export default function ForSellersPage() {
             <div className="info-card">
               <div className="card-icon">🔗</div>
               <h3>Provable claims</h3>
-              <p>Let your buyers verify your recycled-content and spec claims instantly — no back-and-forth.</p>
+              <p>Let your buyers verify your recycled-content and spec claims instantly, with no back-and-forth.</p>
             </div>
           </div>
         </div>

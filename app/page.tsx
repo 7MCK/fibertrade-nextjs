@@ -5,15 +5,15 @@ import { productLines } from '../lib/product-lines'
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/' },
-  title: 'FiberTrade — Every Fiber. One Market.',
+  title: 'FiberTrade: Every Fiber. One Market.',
   description:
-    'The marketplace for synthetic staple fiber and filament yarn. PET, PP and PA — virgin, semi-virgin and regenerated grades — traded between verified counterparties, with spec-matched sourcing and transparent pricing.',
+    'The marketplace for synthetic staple fiber and filament yarn. PET, PP and PA, across virgin, semi-virgin and regenerated grades, traded between verified counterparties, with spec-matched sourcing and transparent pricing.',
 }
 
 const pillars = [
   {
     title: 'Spec-matched sourcing',
-    desc: 'Filter and source by dtex, cut length, profile, crimp, color and origin — virgin, semi-virgin or regenerated — not generic listings.',
+    desc: 'Filter and source by dtex, cut length, profile, crimp, color and origin, whether virgin, semi-virgin or regenerated, not generic listings.',
   },
   {
     title: 'Verified counterparties',
@@ -43,7 +43,7 @@ export default function Home() {
             <p className="section-label">The Fiber Marketplace</p>
             <h1>Every fiber.<br /><span>One market.</span></h1>
             <p className="tagline" style={{ color: 'var(--copper-bright)', fontSize: '18px', fontWeight: 600, marginBottom: '16px' }}>Fibre you can prove.</p>
-            <p>The marketplace for synthetic staple fiber and filament yarn — PET, PP and PA — virgin, semi-virgin and regenerated grades, connecting fiber producers, traders, spinners and nonwoven/technical manufacturers with verified counterparties and transparent, spec-matched sourcing.</p>
+            <p>The marketplace for synthetic staple fiber and filament yarn: PET, PP and PA, virgin, semi-virgin and regenerated grades, connecting fiber producers, traders, spinners and nonwoven/technical manufacturers with verified counterparties and transparent, spec-matched sourcing.</p>
             <div className="hero-btns">
               <a href="#contact" className="btn-primary">Join the marketplace</a>
               <Link href="/prices" className="btn-secondary">View live prices</Link>
@@ -76,7 +76,7 @@ export default function Home() {
         <div className="section-inner">
           <p className="section-label">Product Lines</p>
           <h2 className="section-title">Three fiber types, one marketplace</h2>
-          <p className="section-sub">PET, PP and PA staple fiber and filament yarn — virgin, semi-virgin and regenerated grades, spec-matched for spinning, nonwoven, filling, technical and carpet applications.</p>
+          <p className="section-sub">PET, PP and PA staple fiber and filament yarn, across virgin, semi-virgin and regenerated grades, spec-matched for spinning, nonwoven, filling, technical and carpet applications.</p>
           <div className="product-grid">
             {productLines.map((p) => (
               <Link key={p.slug} href={`/${p.slug}`} className="product-card" style={{ borderTopColor: p.color }}>
@@ -113,7 +113,7 @@ export default function Home() {
         <div className="section-inner">
           <p className="section-label" style={{ color: 'var(--copper-bright)' }}>The Opportunity</p>
           <h2 className="section-title" style={{ color: '#fff' }}>A market still running on phone calls</h2>
-          <p className="section-sub" style={{ color: '#C7B8AC' }}>Placeholder figures — to be replaced with sourced market data ahead of launch.</p>
+          <p className="section-sub" style={{ color: '#C7B8AC' }}>Placeholder figures, to be replaced with sourced market data ahead of launch.</p>
           <div className="stats-grid">
             {[
               { num: '$50B+', label: 'Global synthetic staple fiber & filament yarn market size' },
@@ -159,7 +159,7 @@ export default function Home() {
           <div className="contact-inner">
             <div className="contact-info">
               <h2>Get in touch</h2>
-              <p>Whether you&apos;re a fiber producer, trader, spinner, nonwoven manufacturer or technical/automotive buyer — we want to hear from you.</p>
+              <p>Whether you&apos;re a fiber producer, trader, spinner, nonwoven manufacturer or technical/automotive buyer, we want to hear from you.</p>
               <div className="contact-detail"><span>✉️</span><span>hello@fibertrade.com</span></div>
               <div className="contact-detail"><span>🌍</span><span>Global operations</span></div>
               <div className="contact-detail"><span>🚀</span><span>Platform launching 2026</span></div>

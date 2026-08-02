@@ -4,7 +4,7 @@ import ContactForm from '../../components/ContactForm'
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/contact/' },
   title: 'Contact',
-  description: 'Get in touch with FiberTrade — fiber producers, traders, spinners, manufacturers and investors welcome.',
+  description: 'Get in touch with FiberTrade: fiber producers, traders, spinners, manufacturers and investors welcome.',
 }
 
 export default function ContactPage() {
@@ -14,7 +14,7 @@ export default function ContactPage() {
         <div className="page-hero-inner">
           <p className="badge-line">Contact</p>
           <h1>Get in touch</h1>
-          <p className="desc">Whether you&apos;re a fiber producer, trader, spinner, nonwoven manufacturer, technical/automotive buyer or potential investor — we want to hear from you.</p>
+          <p className="desc">Whether you&apos;re a fiber producer, trader, spinner, nonwoven manufacturer, technical/automotive buyer or potential investor, we want to hear from you.</p>
         </div>
       </div>
 

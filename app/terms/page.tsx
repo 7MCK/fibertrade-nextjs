@@ -23,7 +23,7 @@ export default function TermsPage() {
           <p>By accessing or using the FiberTrade website or marketplace, you agree to be bound by these Terms of Service. If you do not agree, do not use the platform.</p>
 
           <h2 style={{ marginTop: '32px' }}>2. Nature of the platform</h2>
-          <p>FiberTrade is a B2B marketplace facilitating physical trade of synthetic staple fiber and filament yarn — PET, PP and PA, virgin, semi-virgin and regenerated grades — between verified industrial counterparties. FiberTrade is not a financial exchange and does not itself buy, sell or take title to traded material unless expressly stated.</p>
+          <p>FiberTrade is a B2B marketplace facilitating physical trade of synthetic staple fiber and filament yarn (PET, PP and PA, virgin, semi-virgin and regenerated grades) between verified industrial counterparties. FiberTrade is not a financial exchange and does not itself buy, sell or take title to traded material unless expressly stated.</p>
 
           <h2 style={{ marginTop: '32px' }}>3. Verification requirements</h2>
           <p>Access to trade on FiberTrade requires successful completion of KYC (Know Your Customer) verification. FiberTrade may suspend or terminate access for counterparties who fail verification or violate these terms.</p>

@@ -4,7 +4,7 @@ import { getProductLine } from '../../lib/product-lines'
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/pp-fiber/' },
-  title: 'PP Fiber — Virgin & Regenerated Polypropylene Staple Fiber',
+  title: 'PP Fiber: Virgin & Regenerated Polypropylene Staple Fiber',
   description:
     'Virgin and regenerated polypropylene staple fiber on FiberTrade. Nonwoven, geotextile, technical and hygiene-grade fiber; mono and bi-component grades. GRS-certified regenerated grades.',
 }

@@ -3,9 +3,9 @@ import { samplePrices, indexCards } from '../../lib/price-data'
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/prices/' },
-  title: 'Live Prices — Fiber Market Indices',
+  title: 'Live Prices: Fiber Market Indices',
   description:
-    'Illustrative market indices and grade-level pricing across PET, PP and PA staple fiber and filament yarn. Sample data — live feed to be wired in ahead of launch.',
+    'Illustrative market indices and grade-level pricing across PET, PP and PA staple fiber and filament yarn. This is sample data, with a live feed to be wired in ahead of launch.',
 }
 
 export default function PricesPage() {
@@ -16,14 +16,14 @@ export default function PricesPage() {
           <p className="badge-line">Live Prices</p>
           <h1>Fiber market indices</h1>
           <p className="desc">
-            Transparent pricing is one of FiberTrade&apos;s founding pillars. The figures below are illustrative/sample data for now — structured so a live market-data feed can be wired in ahead of launch.
+            Transparent pricing is one of FiberTrade&apos;s founding pillars. The figures below are illustrative/sample data for now, structured so a live market-data feed can be wired in ahead of launch.
           </p>
         </div>
       </div>
 
       <section className="content-section">
         <div className="content-inner">
-          <span className="badge-soon">Sample data — illustrative only</span>
+          <span className="badge-soon">Sample data (illustrative only)</span>
           <h2>Market indices by fiber type</h2>
           <div className="index-cards price-index-grid">
             {indexCards.map((c) => (

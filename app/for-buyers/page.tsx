@@ -14,7 +14,7 @@ export default function ForBuyersPage() {
         <div className="page-hero-inner">
           <p className="badge-line">For Buyers</p>
           <h1>Source with proof, not promises</h1>
-          <p className="desc">Buy PET, PP and PA staple fiber and filament yarn — virgin, semi-virgin and regenerated grades — from KYC-verified counterparties, with spec data attached to every listing.</p>
+          <p className="desc">Buy PET, PP and PA staple fiber and filament yarn (virgin, semi-virgin and regenerated grades) from KYC-verified counterparties, with spec data attached to every listing.</p>
           <a href="/contact" className="btn-primary">Register as a buyer</a>
         </div>
       </div>
@@ -26,7 +26,7 @@ export default function ForBuyersPage() {
             <div className="info-card">
               <div className="card-icon">🎯</div>
               <h3>Spec-matched sourcing</h3>
-              <p>Filter by dtex, cut length, profile, crimp, color and origin using the Fiber Finder — not generic listings.</p>
+              <p>Filter by dtex, cut length, profile, crimp, color and origin using the Fiber Finder, not generic listings.</p>
             </div>
             <div className="info-card">
               <div className="card-icon">✅</div>
@@ -51,7 +51,7 @@ export default function ForBuyersPage() {
             <div className="info-card">
               <div className="card-icon">🔗</div>
               <h3>Traceable claims</h3>
-              <p>Recycled-content proof carried with the listing — auditable on demand for your own customers.</p>
+              <p>Recycled-content proof carried with the listing, auditable on demand for your own customers.</p>
             </div>
           </div>
         </div>

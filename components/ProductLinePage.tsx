@@ -39,7 +39,7 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
       <section className="content-section">
         <div className="content-inner">
           <h2>Specification</h2>
-          <p>Every listing on FiberTrade in this category carries full specification data — linear density, cut length, profile, crimp, matting and origin — so buyers can spec-match before they trade.</p>
+          <p>Every listing on FiberTrade in this category carries full specification data: linear density, cut length, profile, crimp, matting and origin, so buyers can spec-match before they trade.</p>
           <div className="price-table-wrap">
             <table className="specs-table">
               <tbody>
@@ -69,7 +69,7 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
       <section className="content-section">
         <div className="content-inner">
           <h2>Certifications &amp; verification</h2>
-          <p>Certified claims, attached to the listing — not left to a data sheet in an email.</p>
+          <p>Certified claims, attached to the listing, not left to a data sheet in an email.</p>
           <div className="info-grid">
             {line.certifications.map((c) => (
               <div key={c} className="info-card">
@@ -90,7 +90,7 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
             <div className="step-3">
               <div className="step-num" style={{ borderColor: line.color, color: line.color }}>1</div>
               <h3>Spec-matched sourcing</h3>
-              <p>Filter and source by dtex, cut length, profile, crimp, color and origin — not generic listings.</p>
+              <p>Filter and source by dtex, cut length, profile, crimp, color and origin, not generic listings.</p>
             </div>
             <div className="step-3">
               <div className="step-num" style={{ borderColor: line.color, color: line.color }}>2</div>

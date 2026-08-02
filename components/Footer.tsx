@@ -12,7 +12,7 @@ export default function Footer() {
               <FiberTradeMark size={28} dark />
               <FiberTradeWordmark dark size={18} />
             </Link>
-            <p>The marketplace for synthetic staple fiber and filament yarn — PET, PP and PA, virgin, semi-virgin and regenerated grades. Every fiber. One market.</p>
+            <p>The marketplace for synthetic staple fiber and filament yarn: PET, PP and PA, virgin, semi-virgin and regenerated grades. Every fiber. One market.</p>
           </div>
           <div className="footer-col">
             <h4>Product Lines</h4>
@@ -45,7 +45,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <div className="footer-copy">© {new Date().getFullYear()} FiberTrade.com — Every fiber. One market.</div>
+          <div className="footer-copy">© {new Date().getFullYear()} FiberTrade.com. Every fiber. One market.</div>
           <div className="footer-social">
             <a href="https://www.linkedin.com/company/fibertrade" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://x.com/fibertrade" target="_blank" rel="noopener noreferrer">X</a>

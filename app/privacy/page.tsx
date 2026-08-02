@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/privacy/' },
   title: 'Privacy Policy',
-  description: 'FiberTrade privacy policy — how we collect, use and protect your data.',
+  description: 'FiberTrade privacy policy: how we collect, use and protect your data.',
 }
 
 export default function PrivacyPage() {

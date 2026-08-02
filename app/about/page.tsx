@@ -28,9 +28,9 @@ const breadcrumbSchema = {
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.fibertrade.com/about/' },
-  title: 'About FiberTrade — The Marketplace for Synthetic Staple Fiber',
+  title: 'About FiberTrade: The Marketplace for Synthetic Staple Fiber',
   description:
-    'FiberTrade is the digital marketplace for synthetic staple fiber and filament yarn — PET, PP and PA across virgin, semi-virgin and regenerated grades. Spec-matched sourcing, GRS-certified recycled content, verified counterparties.',
+    'FiberTrade is the digital marketplace for synthetic staple fiber and filament yarn, covering PET, PP and PA across virgin, semi-virgin and regenerated grades. Spec-matched sourcing, GRS-certified recycled content, verified counterparties.',
 }
 
 export default function AboutPage() {
@@ -42,7 +42,7 @@ export default function AboutPage() {
           <p className="badge-line">About FiberTrade</p>
           <h1>The marketplace for<br />synthetic staple fiber</h1>
           <p className="desc">
-            For fiber producers, traders, spinners and nonwoven/technical manufacturers, FiberTrade is the digital marketplace covering synthetic staple fiber and filament yarn — PET, PP and PA across virgin, semi-virgin and regenerated grades — with spec-matched sourcing, verified counterparties and transparent pricing on every trade.
+            For fiber producers, traders, spinners and nonwoven/technical manufacturers, FiberTrade is the digital marketplace covering synthetic staple fiber and filament yarn, spanning PET, PP and PA across virgin, semi-virgin and regenerated grades, with spec-matched sourcing, verified counterparties and transparent pricing on every trade.
           </p>
           <a href="/contact" className="btn-primary">Get in Touch</a>
         </div>
@@ -60,7 +60,7 @@ export default function AboutPage() {
             <div className="info-card">
               <div className="card-icon">🔭</div>
               <h3>Vision</h3>
-              <p>Every tonne of staple fiber — virgin or regenerated — sourced by spec, not by guesswork.</p>
+              <p>Every tonne of staple fiber, virgin or regenerated, sourced by spec, not by guesswork.</p>
             </div>
             <div className="info-card">
               <div className="card-icon">🤝</div>
@@ -75,7 +75,7 @@ export default function AboutPage() {
         <div className="content-inner">
           <h2>What FiberTrade Does</h2>
           <p>
-            FiberTrade is the marketplace for synthetic staple fiber and filament yarn — PET, PP and PA, across virgin, semi-virgin and regenerated grades — with every counterparty verified and every listing carrying full specification data: linear density (dtex), cut length, profile, crimp, matting, color and origin.
+            FiberTrade is the marketplace for synthetic staple fiber and filament yarn: PET, PP and PA, across virgin, semi-virgin and regenerated grades, with every counterparty verified and every listing carrying full specification data: linear density (dtex), cut length, profile, crimp, matting, color and origin.
           </p>
           <p>
             Unlike broker networks and generic listing portals, FiberTrade brings spec-based sourcing and institutional-grade trust to a market that still runs on phone calls and relationships. GRS certification and recycled-content claims travel with the listing, not in a separate data sheet.
@@ -90,13 +90,13 @@ export default function AboutPage() {
         <div className="content-inner">
           <h2>The Problem We Solve</h2>
           <p>
-            The synthetic fiber industry spans polymer producers, fiber spinners, traders, converters and thousands of downstream spinning, nonwoven and technical manufacturers — yet most of that trade is negotiated by phone, priced opaquely, and specified inconsistently. A listing described only as &quot;polyester fiber&quot; tells a buyer almost nothing about whether it fits their spinning line.
+            The synthetic fiber industry spans polymer producers, fiber spinners, traders, converters and thousands of downstream spinning, nonwoven and technical manufacturers, yet most of that trade is negotiated by phone, priced opaquely, and specified inconsistently. A listing described only as &quot;polyester fiber&quot; tells a buyer almost nothing about whether it fits their spinning line.
           </p>
           <p>
-            Recycled-content claims are hard to verify at scale. Buyers of regenerated PET and PP fiber increasingly need proof — not assurances — that recycled content is real and GRS certified, particularly as brand-owner sustainability commitments push demand for traceable circular fiber.
+            Recycled-content claims are hard to verify at scale. Buyers of regenerated PET and PP fiber increasingly need proof, not assurances, that recycled content is real and GRS certified, particularly as brand-owner sustainability commitments push demand for traceable circular fiber.
           </p>
           <p>
-            FiberTrade solves this by building spec-matched sourcing and verification infrastructure purpose-built for the fiber trade — filtering by dtex, cut length, profile and origin, with certification attached to every listing.
+            FiberTrade solves this by building spec-matched sourcing and verification infrastructure purpose-built for the fiber trade, filtering by dtex, cut length, profile and origin, with certification attached to every listing.
           </p>
         </div>
       </section>
@@ -105,7 +105,7 @@ export default function AboutPage() {
         <div className="content-inner">
           <h2>Traceability across the value chain</h2>
           <p>
-            FiberTrade is built by the team behind a small group of vertical commodity marketplaces, and recycled-content traceability can carry through a digital product passport from waste bale to resin pellet to fiber thread — so a claim made at the start of the chain stays verifiable at the end of it.
+            FiberTrade is built by the team behind a small group of vertical commodity marketplaces, and recycled-content traceability can carry through a digital product passport from waste bale to resin pellet to fiber thread, so a claim made at the start of the chain stays verifiable at the end of it.
           </p>
         </div>
       </section>

@@ -5,22 +5,22 @@ import Footer from '../components/Footer'
 
 export const metadata: Metadata = {
   title: {
-    default: 'FiberTrade — Every Fiber. One Market.',
+    default: 'FiberTrade: Every Fiber. One Market.',
     template: '%s | FiberTrade',
   },
   description:
-    'FiberTrade is the digital marketplace for synthetic staple fiber and filament yarn. Covering PET, PP and PA fiber across virgin, semi-virgin and regenerated grades, FiberTrade connects producers, traders and manufacturers worldwide — with spec-matched sourcing, GRS-certified recycled content, transparent pricing and verified counterparties on every trade.',
+    'FiberTrade is the digital marketplace for synthetic staple fiber and filament yarn. Covering PET, PP and PA fiber across virgin, semi-virgin and regenerated grades, FiberTrade connects producers, traders and manufacturers worldwide, with spec-matched sourcing, GRS-certified recycled content, transparent pricing and verified counterparties on every trade.',
   metadataBase: new URL('https://www.fibertrade.com'),
   openGraph: {
     siteName: 'FiberTrade',
     type: 'website',
-    title: 'FiberTrade — Every Fiber. One Market.',
+    title: 'FiberTrade: Every Fiber. One Market.',
     description:
-      'The marketplace for synthetic staple fiber and filament yarn. PET, PP and PA — virgin, semi-virgin and regenerated grades — traded between verified counterparties.',
+      'The marketplace for synthetic staple fiber and filament yarn. PET, PP and PA, across virgin, semi-virgin and regenerated grades, traded between verified counterparties.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'FiberTrade — Every Fiber. One Market.',
+    title: 'FiberTrade: Every Fiber. One Market.',
     description: 'The marketplace for synthetic staple fiber and filament yarn.',
   },
   icons: {
