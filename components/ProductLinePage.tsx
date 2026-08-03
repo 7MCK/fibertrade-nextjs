@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import type { ProductLine } from '../lib/product-lines'
 import SchemaMarkup from './SchemaMarkup'
 
@@ -39,6 +40,15 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
       <section className="content-section">
         <div className="content-inner">
           <h2>Specification</h2>
+          <div style={{ borderRadius: '12px', overflow: 'hidden', marginBottom: '28px', border: '1px solid var(--line)' }}>
+            <Image
+              src="/images/guide-dtex-fiber-macro.jpg"
+              alt={`${line.name} linear density measurement, close-up`}
+              width={1376}
+              height={768}
+              style={{ width: '100%', height: 'auto', display: 'block' }}
+            />
+          </div>
           <p>Every listing on FiberTrade in this category carries full specification data: <Link href="/guides/what-is-dtex">linear density (dtex)</Link>, cut length, profile, crimp, matting and <Link href="/guides/virgin-vs-semi-virgin-vs-regenerated-fiber">origin</Link>, so buyers can spec-match before they trade.</p>
           <div className="price-table-wrap">
             <table className="specs-table">
@@ -69,13 +79,29 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
               <div key={g} className="grade-pill" style={{ borderTopColor: line.color }}>{g}</div>
             ))}
           </div>
+
+          <h3 style={{ marginTop: '40px' }}>Base colors</h3>
+          <p>{line.colorNote}</p>
+          <div className="grade-grid" style={{ '--accent': line.color, maxWidth: '480px' } as React.CSSProperties}>
+            {line.colors.map((c) => (
+              <div key={c} className="grade-pill" style={{ borderTopColor: line.color }}>{c}</div>
+            ))}
+          </div>
+
+          <h3 style={{ marginTop: '32px' }}>Matting / luster</h3>
+          <p>Every grade is available across the full matting range below, specified per order to match the finish your process needs.</p>
+          <div className="grade-grid" style={{ '--accent': line.color, maxWidth: '480px' } as React.CSSProperties}>
+            {line.matting.map((m) => (
+              <div key={m} className="grade-pill" style={{ borderTopColor: line.color }}>{m}</div>
+            ))}
+          </div>
         </div>
       </section>
 
       <section className="content-section">
         <div className="content-inner">
           <h2>Certifications &amp; verification</h2>
-          <p>Certified claims, attached to the listing, not left to a data sheet in an email. See our <Link href="/guides/grs-certification-explained">GRS certification guide</Link> for what these claims actually verify.</p>
+          <p>Certified claims, attached to the listing, not left to a data sheet in an email. See our <Link href="/guides/grs-certification-explained">GRS certification guide</Link> for what these claims actually verify, and the full <Link href="/verification">verification and certifications</Link> process for how counterparties are checked.</p>
           <div className="info-grid">
             {line.certifications.map((c) => (
               <div key={c} className="info-card">
@@ -109,6 +135,7 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
               <p>Logistics and compliance support so a trade isn&apos;t done until material arrives.</p>
             </div>
           </div>
+          <p style={{ marginTop: '32px' }}>Not sure whether you need staple fiber or filament yarn for your process? See our <Link href="/guides/staple-fiber-vs-filament-yarn">staple fiber vs filament yarn guide</Link>, or browse all <Link href="/guides">buyer guides</Link>.</p>
         </div>
       </section>
 

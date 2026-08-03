@@ -101,10 +101,10 @@ export default function AboutPage() {
             The synthetic fiber industry spans polymer producers, fiber spinners, traders, converters and thousands of downstream spinning, nonwoven and technical manufacturers, yet most of that trade is negotiated by phone, priced opaquely, and specified inconsistently. A listing described only as &quot;polyester fiber&quot; tells a buyer almost nothing about whether it fits their spinning line.
           </p>
           <p>
-            Recycled-content claims are hard to verify at scale. Buyers of regenerated PET and PP fiber increasingly need proof, not assurances, that recycled content is real and GRS certified, particularly as brand-owner sustainability commitments push demand for traceable circular fiber.
+            Recycled-content claims are hard to verify at scale. Buyers of regenerated <Link href="/pet-fiber">PET</Link> and <Link href="/pp-fiber">PP fiber</Link> increasingly need proof, not assurances, that recycled content is real and <Link href="/guides/grs-certification-explained">GRS certified</Link>, particularly as brand-owner sustainability commitments push demand for traceable circular fiber.
           </p>
           <p>
-            FiberTrade solves this by building spec-matched sourcing and verification infrastructure purpose-built for the fiber trade, filtering by dtex, cut length, profile and origin, with certification attached to every listing.
+            FiberTrade solves this by building spec-matched sourcing and verification infrastructure purpose-built for the fiber trade, filtering by <Link href="/guides/what-is-dtex">dtex</Link>, cut length, profile and origin, with certification attached to every listing. See <Link href="/how-it-works">how it works</Link> from listing to settlement.
           </p>
         </div>
       </section>
@@ -113,7 +113,7 @@ export default function AboutPage() {
         <div className="content-inner">
           <h2>Traceability across the value chain</h2>
           <p>
-            FiberTrade is built by the team behind a small group of vertical commodity marketplaces, and recycled-content traceability can carry through a digital product passport from waste bale to resin pellet to fiber thread, so a claim made at the start of the chain stays verifiable at the end of it.
+            FiberTrade is built by the team behind a small group of vertical commodity marketplaces, and recycled-content traceability can carry through a digital product passport from waste bale to resin pellet to fiber thread, so a claim made at the start of the chain stays verifiable at the end of it. Explore fiber origin in more depth in our <Link href="/guides/virgin-vs-semi-virgin-vs-regenerated-fiber">virgin vs semi-virgin vs regenerated fiber guide</Link>, or browse all <Link href="/guides">buyer guides</Link>.
           </p>
         </div>
       </section>

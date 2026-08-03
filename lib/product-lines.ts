@@ -6,6 +6,9 @@ export type ProductLine = {
   color: string
   description: string
   grades: string[]
+  colors: string[]
+  colorNote: string
+  matting: string[]
   certifications: string[]
   specs: { label: string; value: string }[]
   icon: string
@@ -24,6 +27,9 @@ export const productLines: ProductLine[] = [
       'Virgin solid', 'Virgin hollow', 'Regenerated (rPET)', 'Siliconized',
       'High tenacity', 'Flame retardant', 'Bi-component', 'Semi-virgin',
     ],
+    colors: ['White', 'Raw White'],
+    colorNote: 'White and Raw White are the standard base colors. Other colors are customizable and available on request; they are not standard SKUs.',
+    matting: ['Dull', 'Semi-Dull', 'Bright'],
     certifications: ['GRS (Global Recycled Standard)', 'Recycled-content mass-balance verification', 'OEKO-TEX flagging where applicable'],
     specs: [
       { label: 'Linear density', value: '1.3–28 dtex' },
@@ -31,7 +37,7 @@ export const productLines: ProductLine[] = [
       { label: 'Profile', value: 'Solid or hollow (1–7 hole)' },
       { label: 'Crimp', value: 'Low to high' },
       { label: 'Matting', value: 'Dull, semi-dull or bright' },
-      { label: 'Color', value: 'White, Raw White (other colors available on a customized, request basis; not standard SKUs)' },
+      { label: 'Color', value: 'White, Raw White (standard base colors); other colors customizable on request' },
       { label: 'Origin', value: 'Virgin, semi-virgin, regenerated' },
       { label: 'Applications', value: 'Spinning, nonwoven, filling/hometextile (pillows, duvets), technical/automotive' },
     ],
@@ -49,6 +55,9 @@ export const productLines: ProductLine[] = [
       'Virgin mono', 'Bi-component', 'Regenerated (rPP)', 'Hygiene grade',
       'Geotextile grade', 'Nonwoven grade',
     ],
+    colors: ['White', 'Raw White'],
+    colorNote: 'White and Raw White are the standard base colors. Other colors are customizable and available on request; they are not standard SKUs.',
+    matting: ['Dull', 'Semi-Dull', 'Bright'],
     certifications: ['GRS (Global Recycled Standard)', 'Recycled-content mass-balance verification'],
     specs: [
       { label: 'Linear density', value: '1.7–17 dtex' },
@@ -56,7 +65,7 @@ export const productLines: ProductLine[] = [
       { label: 'Profile', value: 'Solid, round; mono or bi-component' },
       { label: 'Crimp', value: 'Low to medium' },
       { label: 'Matting', value: 'Dull, semi-dull or bright' },
-      { label: 'Color', value: 'White, Raw White (other colors available on a customized, request basis; not standard SKUs)' },
+      { label: 'Color', value: 'White, Raw White (standard base colors); other colors customizable on request' },
       { label: 'Origin', value: 'Virgin, regenerated' },
       { label: 'Applications', value: 'Nonwoven, geotextile, technical, hygiene-grade' },
     ],
@@ -74,14 +83,17 @@ export const productLines: ProductLine[] = [
       'PA6 staple', 'PA66 staple', 'High tenacity', 'Carpet grade',
       'Technical filament yarn', 'Industrial spinning grade',
     ],
-    certifications: ['GRS (Global Recycled Standard) — regenerated grades', 'Recycled-content mass-balance verification'],
+    colors: ['White', 'Raw White'],
+    colorNote: 'White and Raw White are the standard base colors. Other colors are customizable and available on request; they are not standard SKUs.',
+    matting: ['Dull', 'Semi-Dull', 'Bright'],
+    certifications: ['GRS (Global Recycled Standard), for regenerated grades', 'Recycled-content mass-balance verification'],
     specs: [
       { label: 'Linear density', value: '2.2–22 dtex' },
       { label: 'Cut length', value: '51–120 mm' },
       { label: 'Profile', value: 'Solid, round or trilobal' },
       { label: 'Crimp', value: 'Medium to high' },
       { label: 'Matting', value: 'Dull, semi-dull or bright' },
-      { label: 'Color', value: 'White, Raw White (other colors available on a customized, request basis; not standard SKUs)' },
+      { label: 'Color', value: 'White, Raw White (standard base colors); other colors customizable on request' },
       { label: 'Origin', value: 'Virgin, regenerated' },
       { label: 'Applications', value: 'Carpet, technical textile, industrial spinning' },
     ],
