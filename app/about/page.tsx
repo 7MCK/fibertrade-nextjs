@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import SchemaMarkup from '../../components/SchemaMarkup'
 
@@ -50,6 +51,13 @@ export default function AboutPage() {
 
       <section className="content-section">
         <div className="content-inner">
+          <Image
+            src="/images/about-hero-fiber-mill.jpg"
+            alt="Technician monitoring synthetic staple fiber spinning lines in an industrial fiber mill"
+            width={1376}
+            height={768}
+            style={{ width: '100%', height: 'auto', borderRadius: '10px', marginBottom: '40px' }}
+          />
           <h2>Mission, Vision, Promise</h2>
           <div className="info-grid">
             <div className="info-card">
@@ -75,10 +83,10 @@ export default function AboutPage() {
         <div className="content-inner">
           <h2>What FiberTrade Does</h2>
           <p>
-            FiberTrade is the marketplace for synthetic staple fiber and filament yarn: PET, PP and PA, across virgin, semi-virgin and regenerated grades, with every counterparty verified and every listing carrying full specification data: linear density (dtex), cut length, profile, crimp, matting, color and origin.
+            FiberTrade is the marketplace for synthetic staple fiber and <Link href="/guides/staple-fiber-vs-filament-yarn">filament yarn</Link>: <Link href="/pet-fiber">PET</Link>, <Link href="/pp-fiber">PP</Link> and <Link href="/pa-fiber">PA</Link>, across <Link href="/guides/virgin-vs-semi-virgin-vs-regenerated-fiber">virgin, semi-virgin and regenerated grades</Link>, with every counterparty verified and every listing carrying full specification data: <Link href="/guides/what-is-dtex">linear density (dtex)</Link>, cut length, profile, crimp, matting, color and origin.
           </p>
           <p>
-            Unlike broker networks and generic listing portals, FiberTrade brings spec-based sourcing and institutional-grade trust to a market that still runs on phone calls and relationships. GRS certification and recycled-content claims travel with the listing, not in a separate data sheet.
+            Unlike broker networks and generic listing portals, FiberTrade brings spec-based sourcing and institutional-grade trust to a market that still runs on phone calls and relationships. <Link href="/guides/grs-certification-explained">GRS certification and recycled-content claims</Link> travel with the listing, not in a separate data sheet.
           </p>
           <p>
             This is not a financial exchange. FiberTrade facilitates physical B2B trading between industrial counterparties: producers, traders, spinners, nonwoven manufacturers and technical/automotive buyers. All counterparties are KYC verified before their first trade, and settlement is handled securely with full documentation on every transaction.

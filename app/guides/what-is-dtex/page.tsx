@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import SchemaMarkup from '../../../components/SchemaMarkup'
 
@@ -97,8 +98,16 @@ export default function WhatIsDtexGuide() {
             A 1.4 dtex fiber weighs 1.4 grams for every 10,000 metres of continuous length. A 17 dtex fiber, common in geotextile and technical applications, weighs more than ten times as much per unit length and is correspondingly thicker and coarser to the touch. The lower the dtex number, the finer the fiber; the higher the number, the coarser it is.
           </p>
           <p>
-            Because dtex is a ratio of mass to length rather than a physical measurement of diameter, it does not vary with polymer density the way a direct diameter measurement would. This is exactly why the textile and technical fiber industries adopted it as the standard unit: it lets buyers compare fiber fineness across different polymer types, including PET, PP and PA, on a consistent basis.
+            Because dtex is a ratio of mass to length rather than a physical measurement of diameter, it does not vary with polymer density the way a direct diameter measurement would. This is exactly why the textile and technical fiber industries adopted it as the standard unit: it lets buyers compare fiber fineness across different polymer types, including <Link href="/pet-fiber">PET</Link>, <Link href="/pp-fiber">PP</Link> and <Link href="/pa-fiber">PA</Link>, on a consistent basis.
           </p>
+
+          <Image
+            src="/images/guide-dtex-fiber-macro.jpg"
+            alt="Macro photograph of a caliper measuring the diameter of individual staple fiber filaments in a lab setting"
+            width={1376}
+            height={768}
+            style={{ width: '100%', height: 'auto', borderRadius: '10px', margin: '32px 0' }}
+          />
 
           <h2 style={{ marginTop: '40px' }}>Dtex vs denier: the conversion</h2>
           <p>
@@ -186,6 +195,9 @@ export default function WhatIsDtexGuide() {
           </p>
           <p>
             When comparing suppliers, always confirm the dtex is a controlled specification with a stated tolerance (commonly &plusmn;5 to &plusmn;10 percent for staple fiber), not just a nominal target. Variation outside tolerance is one of the most common causes of processing complaints in the staple fiber trade, and it is exactly the kind of detail that gets lost when fiber is described only as "polyester fiber" rather than specified by dtex, cut length and profile.
+          </p>
+          <p>
+            Dtex is also independent of fiber origin: virgin, semi-virgin and regenerated grades are all specified and traded by the same dtex ranges, though origin can affect how tight a dtex tolerance is achievable in practice. See our <Link href="/guides/virgin-vs-semi-virgin-vs-regenerated-fiber">virgin vs semi-virgin vs regenerated fiber guide</Link> for how origin affects achievable spec range, and our <Link href="/guides/staple-fiber-vs-filament-yarn">staple fiber vs filament yarn guide</Link> for how dtex applies differently once fiber is spun into yarn.
           </p>
         </div>
       </section>

@@ -39,9 +39,15 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
       <section className="content-section">
         <div className="content-inner">
           <h2>Specification</h2>
-          <p>Every listing on FiberTrade in this category carries full specification data: linear density, cut length, profile, crimp, matting and origin, so buyers can spec-match before they trade.</p>
+          <p>Every listing on FiberTrade in this category carries full specification data: <Link href="/guides/what-is-dtex">linear density (dtex)</Link>, cut length, profile, crimp, matting and <Link href="/guides/virgin-vs-semi-virgin-vs-regenerated-fiber">origin</Link>, so buyers can spec-match before they trade.</p>
           <div className="price-table-wrap">
             <table className="specs-table">
+              <thead>
+                <tr>
+                  <th style={{ width: '220px' }}>Specification</th>
+                  <th>Value</th>
+                </tr>
+              </thead>
               <tbody>
                 {line.specs.map((s) => (
                   <tr key={s.label}>
@@ -69,7 +75,7 @@ export default function ProductLinePage({ line }: { line: ProductLine }) {
       <section className="content-section">
         <div className="content-inner">
           <h2>Certifications &amp; verification</h2>
-          <p>Certified claims, attached to the listing, not left to a data sheet in an email.</p>
+          <p>Certified claims, attached to the listing, not left to a data sheet in an email. See our <Link href="/guides/grs-certification-explained">GRS certification guide</Link> for what these claims actually verify.</p>
           <div className="info-grid">
             {line.certifications.map((c) => (
               <div key={c} className="info-card">

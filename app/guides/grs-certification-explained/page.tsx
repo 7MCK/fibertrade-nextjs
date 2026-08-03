@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import SchemaMarkup from '../../../components/SchemaMarkup'
 
@@ -94,8 +95,16 @@ export default function GrsGuide() {
             The Global Recycled Standard (GRS) is an international, voluntary certification for products containing recycled material, owned and maintained by Textile Exchange, a nonprofit standards organization focused on textile materials. GRS certifies two things at once: the recycled content of the material, and the social, environmental and chemical practices used at every stage of processing that material into a finished product.
           </p>
           <p>
-            For regenerated PET and PP fiber, GRS is the certification buyers ask for most often, because it is independently audited rather than self-declared, and because the certificate travels with the shipment as a specific, traceable document rather than a general marketing claim.
+            For regenerated <Link href="/pet-fiber">PET</Link> and <Link href="/pp-fiber">PP</Link> fiber, GRS is the certification buyers ask for most often, because it is independently audited rather than self-declared, and because the certificate travels with the shipment as a specific, traceable document rather than a general marketing claim.
           </p>
+
+          <Image
+            src="/images/guide-grs-recycling-bales.jpg"
+            alt="Baled recycled plastic bottles moving on a conveyor into a recycling facility for GRS-certified fiber production"
+            width={1376}
+            height={768}
+            style={{ width: '100%', height: 'auto', borderRadius: '10px', margin: '32px 0' }}
+          />
 
           <h2 style={{ marginTop: '40px' }}>Chain of custody: the part that actually matters</h2>
           <p>
@@ -113,7 +122,7 @@ export default function GrsGuide() {
             A product needs a minimum of 20 percent recycled material by weight to qualify for GRS certification at all. Above that floor, GRS requires the exact recycled content percentage to be stated and verified rather than rounded or estimated; a fiber certified at 100 percent recycled content must actually contain 100 percent recycled input, verified through mass-balance or physical tracking of material through the supply chain.
           </p>
           <p>
-            Most regenerated fiber traded on FiberTrade sits well above the minimum threshold: bottle-flake-derived rPET fiber is commonly 100 percent recycled content, while blended or semi-virgin grades will state a specific percentage, such as 30 percent or 50 percent recycled, rather than using "recycled" as an unqualified label.
+            Most regenerated fiber traded on FiberTrade sits well above the minimum threshold: bottle-flake-derived rPET fiber is commonly 100 percent recycled content, while blended or semi-virgin grades will state a specific percentage, such as 30 percent or 50 percent recycled, rather than using "recycled" as an unqualified label. See our <Link href="/guides/virgin-vs-semi-virgin-vs-regenerated-fiber">virgin vs semi-virgin vs regenerated fiber guide</Link> for how these origin categories differ beyond certification status.
           </p>
 
           <h2 style={{ marginTop: '40px' }}>What GRS certifies beyond recycled content</h2>

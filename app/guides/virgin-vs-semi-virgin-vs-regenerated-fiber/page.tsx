@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import SchemaMarkup from '../../../components/SchemaMarkup'
 
@@ -91,8 +92,16 @@ export default function OriginGuide() {
         <div className="content-inner">
           <h2>Virgin fiber</h2>
           <p>
-            Virgin fiber is produced entirely from newly polymerized resin: PET, PP or PA that has never been through a prior use cycle or reprocessing step. Because the polymer chain has not been degraded by a previous melt cycle, virgin resin offers the most predictable and widest achievable range of intrinsic viscosity, molecular weight distribution and melt flow, which translates directly into the widest range of specifiable fiber properties: finer achievable dtex, higher achievable tenacity, and the tightest lot-to-lot consistency.
+            Virgin fiber is produced entirely from newly polymerized resin: <Link href="/pet-fiber">PET</Link>, <Link href="/pp-fiber">PP</Link> or <Link href="/pa-fiber">PA</Link> that has never been through a prior use cycle or reprocessing step. Because the polymer chain has not been degraded by a previous melt cycle, virgin resin offers the most predictable and widest achievable range of intrinsic viscosity, molecular weight distribution and melt flow, which translates directly into the widest range of specifiable fiber properties: finer achievable <Link href="/guides/what-is-dtex">dtex</Link>, higher achievable tenacity, and the tightest lot-to-lot consistency.
           </p>
+
+          <Image
+            src="/images/guide-virgin-regenerated-pellets.jpg"
+            alt="Close-up of virgin and regenerated polymer resin pellets used as feedstock for staple fiber production"
+            width={1376}
+            height={768}
+            style={{ width: '100%', height: 'auto', borderRadius: '10px', margin: '32px 0' }}
+          />
           <p>
             Virgin fiber is the default choice for technical and high-performance applications, such as high-tenacity industrial yarn, fine hygiene-grade nonwoven fiber, and any application where consistent, guaranteed physical properties matter more than input cost or recycled-content credentials.
           </p>

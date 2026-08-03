@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import SchemaMarkup from '../../../components/SchemaMarkup'
 
@@ -94,8 +95,16 @@ export default function StapleVsFilamentGuide() {
             Staple fiber is produced as continuous filament straight off the spinning line, then mechanically cut into short, discrete lengths, typically 32 to 150 millimetres for PET and PP, or 51 to 120 millimetres for PA. Those cut lengths cannot be used directly as yarn; they must go through a separate spinning process (ring spinning, open-end spinning, or air-jet spinning) that twists many individual fibers together into a continuous, cohesive yarn strand, or through a carding and bonding process to form a nonwoven web.
           </p>
           <p>
-            Cut length is chosen to match the intended process: cotton-system spinning mills typically want shorter cut lengths compatible with their drafting rollers, while nonwoven carding lines and filling applications use their own characteristic length ranges. Crimp is added to staple fiber specifically to give it the cohesion and bulk needed to card, draft or loft correctly, since a straight, uncrimped cut fiber has poor fiber-to-fiber grip.
+            Cut length is chosen to match the intended process: cotton-system spinning mills typically want shorter cut lengths compatible with their drafting rollers, while nonwoven carding lines and filling applications use their own characteristic length ranges. Crimp is added to staple fiber specifically to give it the cohesion and bulk needed to card, draft or loft correctly, since a straight, uncrimped cut fiber has poor fiber-to-fiber grip. Cut length and crimp are specified alongside <Link href="/guides/what-is-dtex">dtex</Link> on every genuine staple fiber spec sheet.
           </p>
+
+          <Image
+            src="/images/guide-staple-filament-yarn.jpg"
+            alt="Laboratory measurement of cut staple fiber lengths compared against continuous filament yarn samples"
+            width={1376}
+            height={768}
+            style={{ width: '100%', height: 'auto', borderRadius: '10px', margin: '32px 0' }}
+          />
 
           <h2 style={{ marginTop: '40px' }}>Filament yarn: continuous, ready to use</h2>
           <p>
@@ -150,7 +159,7 @@ export default function StapleVsFilamentGuide() {
             For staple fiber, confirm dtex, cut length, crimp and profile (solid or hollow) against your specific line requirements; see our <Link href="/guides/what-is-dtex">dtex guide</Link> for how linear density drives fit. For filament yarn, confirm total denier, filament count (the number of individual continuous filaments bundled into the yarn), twist level, and tenacity, since these determine how the yarn will behave in weaving, knitting or technical end use.
           </p>
           <p>
-            Both forms should carry origin flagging (virgin, semi-virgin or regenerated) and, where applicable, GRS certification for recycled content, exactly as with staple fiber. The physical form changes the process it fits; it does not change the need for verified specification and certification data attached to the listing.
+            Both forms should carry origin flagging (<Link href="/guides/virgin-vs-semi-virgin-vs-regenerated-fiber">virgin, semi-virgin or regenerated</Link>) and, where applicable, <Link href="/guides/grs-certification-explained">GRS certification</Link> for recycled content, exactly as with staple fiber. The physical form changes the process it fits; it does not change the need for verified specification and certification data attached to the listing. Both forms are available on FiberTrade across <Link href="/pet-fiber">PET</Link>, <Link href="/pp-fiber">PP</Link> and <Link href="/pa-fiber">PA</Link>.
           </p>
         </div>
       </section>
