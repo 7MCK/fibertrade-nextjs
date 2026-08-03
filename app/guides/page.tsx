@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Image from 'next/image'
 import SchemaMarkup from '../../components/SchemaMarkup'
 
 export const metadata: Metadata = {
@@ -32,24 +33,28 @@ const GUIDES = [
   {
     href: '/guides/what-is-dtex',
     icon: '📏',
+    image: '/images/guide-dtex-fiber-macro.jpg',
     title: "What Is Dtex? A Buyer's Guide to Fiber Linear Density",
     desc: 'How dtex is measured, how it relates to denier, and why linear density is the single most important spec on any fiber order.',
   },
   {
     href: '/guides/grs-certification-explained',
     icon: '♻️',
+    image: '/images/guide-grs-recycling-bales.jpg',
     title: 'GRS Certification Explained',
     desc: 'What the Global Recycled Standard actually verifies, how chain-of-custody claims work, and why a GRS certificate is not the same as a recycled-content percentage.',
   },
   {
     href: '/guides/virgin-vs-semi-virgin-vs-regenerated-fiber',
     icon: '🔬',
+    image: '/images/guide-virgin-regenerated-pellets.jpg',
     title: 'Virgin vs Semi-Virgin vs Regenerated Fiber',
     desc: 'What separates virgin polymer, semi-virgin blends and regenerated (recycled) fiber, and what each origin means for cost, consistency and sustainability claims.',
   },
   {
     href: '/guides/staple-fiber-vs-filament-yarn',
     icon: '🧵',
+    image: '/images/guide-staple-filament-yarn.jpg',
     title: 'Staple Fiber vs Filament Yarn',
     desc: 'The structural difference between staple fiber and filament yarn, and how that difference drives applications from spinning to nonwoven to technical textile.',
   },
@@ -72,11 +77,20 @@ export default function GuidesPage() {
           <div className="info-grid">
             {GUIDES.map((g) => (
               <Link key={g.href} href={g.href} style={{ textDecoration: 'none' }}>
-                <div className="info-card" style={{ cursor: 'pointer', height: '100%' }}>
-                  <div className="card-icon">{g.icon}</div>
-                  <h3>{g.title}</h3>
-                  <p>{g.desc}</p>
-                  <span style={{ color: 'var(--copper)', fontWeight: 600, fontSize: '13px', display: 'inline-block', marginTop: '14px' }}>Read guide →</span>
+                <div className="info-card" style={{ cursor: 'pointer', height: '100%', padding: 0, overflow: 'hidden' }}>
+                  <Image
+                    src={g.image}
+                    alt={g.title}
+                    width={1376}
+                    height={768}
+                    style={{ width: '100%', height: '160px', objectFit: 'cover', display: 'block' }}
+                  />
+                  <div style={{ padding: '26px' }}>
+                    <div className="card-icon">{g.icon}</div>
+                    <h3>{g.title}</h3>
+                    <p>{g.desc}</p>
+                    <span style={{ color: 'var(--copper)', fontWeight: 600, fontSize: '13px', display: 'inline-block', marginTop: '14px' }}>Read guide →</span>
+                  </div>
                 </div>
               </Link>
             ))}
