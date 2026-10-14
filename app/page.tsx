@@ -160,9 +160,18 @@ export default function Home() {
             <div className="contact-info">
               <h2>Get in touch</h2>
               <p>Whether you&apos;re a fiber producer, trader, spinner, nonwoven manufacturer or technical/automotive buyer, we want to hear from you.</p>
-              <div className="contact-detail"><span>✉️</span><span>hello@fibertrade.com</span></div>
-              <div className="contact-detail"><span>🌍</span><span>Global operations</span></div>
-              <div className="contact-detail"><span>🚀</span><span>Platform launching 2026</span></div>
+              <div className="contact-detail">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E9BE9" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <span>hello@fibertrade.com</span>
+              </div>
+              <div className="contact-detail">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E9BE9" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+                <span>Global operations</span>
+              </div>
+              <div className="contact-detail">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E9BE9" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2c2.5 2.5 4 6 4 9.5 0 2-.8 3.8-2 5.3l-2 2.2-2-2.2c-1.2-1.5-2-3.3-2-5.3C8 8 9.5 4.5 12 2Z"/><circle cx="12" cy="10" r="1.6"/><path d="M9 17.5c-1 .7-1.6 1.8-1.6 3.5M15 17.5c1 .7 1.6 1.8 1.6 3.5"/></svg>
+                <span>Platform launching 2026</span>
+              </div>
             </div>
             <ContactForm />
           </div>
